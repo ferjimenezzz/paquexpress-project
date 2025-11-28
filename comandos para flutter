@@ -1,0 +1,4 @@
+cd mobile_app
+flutter clean
+flutter pub get
+flutter run

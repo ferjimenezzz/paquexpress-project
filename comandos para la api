@@ -1,0 +1,10 @@
+ # Navegar a la carpeta backend
+cd C:\xampp\htdocs\paquexpress-project\backend
+# Activar el entorno virtual
+# Windows:
+venv\Scripts\activate
+
+ # Con el venv activado, ejecutar:
+python run.py
+
+python -m uvicorn main:app --reload --host 0.0.0.0 --port 8000
